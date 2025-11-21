@@ -1,0 +1,5 @@
+{
+  "name": "Gemini WebChat",
+  "description": "A professional, responsive AI chat interface powered by Google Gemini 2.5 Flash, featuring streaming responses, history management, and code syntax highlighting support.",
+  "requestFramePermissions": []
+}
